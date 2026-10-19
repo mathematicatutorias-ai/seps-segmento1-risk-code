@@ -1,13 +1,13 @@
 {
-  "started_at": "2026-10-07T04:26:55.775973+00:00",
+  "started_at": "2026-10-19T02:27:28.300548+00:00",
   "backend": "parquet+duckdb",
   "sources_checked": 10,
   "sources_discovered": 10,
-  "inserted": 0,
+  "inserted": 55136,
   "updated": 0,
-  "unchanged": 0,
+  "unchanged": 435348,
   "resume_skipped": 8,
-  "source_sha_skipped": 1,
+  "source_sha_skipped": 0,
   "errors": [
     {
       "source": "EEFF-MEN-BASE-ANTERIORES",
@@ -17,6 +17,13 @@
   "warnings": [],
   "discovery": {
     "diagnostics": [
+      {
+        "source_key": "eeff_monthly",
+        "page": 1,
+        "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/",
+        "ok": true,
+        "matches": 0
+      },
       {
         "source_key": "eeff_monthly",
         "page": 2,
@@ -30,13 +37,6 @@
         "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/3/",
         "ok": true,
         "matches": 1
-      },
-      {
-        "source_key": "eeff_monthly",
-        "page": 1,
-        "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/",
-        "ok": true,
-        "matches": 0
       }
     ],
     "modes": [
@@ -56,8 +56,8 @@
     "reason": "parquet_exists"
   },
   "features": {
-    "rows": 122233,
-    "peer_rows": 2897,
+    "rows": 123576,
+    "peer_rows": 2925,
     "features": 8,
     "components": 24
   },
@@ -78,21 +78,21 @@
     "mode": "live",
     "entities": 52,
     "default_ruc": "1790866084001",
-    "generated_at": "2026-10-07T04:35:10.688958+00:00",
-    "bundle_bytes": 5067367,
-    "build_id": "0261007T0435106889580000",
+    "generated_at": "2026-10-19T02:34:47.646383+00:00",
+    "bundle_bytes": 5117121,
+    "build_id": "0261019T0234476463830000",
     "index": "/content/drive/MyDrive/seps-segmento1-risk/githubpage/index.html"
   },
   "storage": {
     "backend": "parquet+duckdb",
-    "partitions": 104,
-    "rows_manifest": 5622471,
+    "partitions": 105,
+    "rows_manifest": 5677607,
     "first_period": "2018-01",
-    "last_period": "2026-08",
+    "last_period": "2026-09",
     "sources": 9,
     "path": "/content/drive/MyDrive/seps-segmento1-risk/data/parquet/eeff"
   },
-  "finished_at": "2026-10-07T04:36:17.034821+00:00",
+  "finished_at": "2026-10-19T02:35:56.751439+00:00",
   "atlas": {
     "nodes": 275,
     "edges": 280,
@@ -100,9 +100,9 @@
     "unresolved": 0,
     "handoff": {
       "latest": "atlas/handoff/LATEST_STATE.zip",
-      "snapshot": "atlas/handoff/snapshots/SEPS_STATE_20261007043718.zip",
+      "snapshot": "atlas/handoff/snapshots/SEPS_STATE_20261019023619.zip",
       "files": 123,
-      "sha256": "f8119f1426d06893ff2bf44c03ed70012f05fc23946e8a6fa9027686e6452713"
+      "sha256": "185a974f148769ad8e6ded08c63739c3beebafc36c345b5768513bcaeeb65466"
     }
   }
 }
