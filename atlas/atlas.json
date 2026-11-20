@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-19T02:36:17.450188+00:00",
+  "generated_at": "2026-11-20T03:44:13.016321+00:00",
   "nodes": [
     {
       "id": "file:.github/workflows/pages.yml",
@@ -27,7 +27,7 @@
       "kind": "file",
       "path": "MASTER_SEPS.ipynb",
       "label": "MASTER_SEPS.ipynb",
-      "sha256": "dc30731ce34c1a4c5d0be3f715a31da9a2d7c4ae708ef7e2a274a972c707925d"
+      "sha256": "5f5921e09e2c9d8a32db94a1b30a553efb063eed7491cfd380505a5ea100a742"
     },
     {
       "id": "file:PROJECT_TREE.txt",
@@ -174,7 +174,7 @@
       "kind": "file",
       "path": "githubpage/index.html",
       "label": "githubpage/index.html",
-      "sha256": "401e833038e1e790cdc14e8639e03e3fdeb1cdc5a0924fe9f25f6e563a6e2b11"
+      "sha256": "56aaea83817b9122f3a7a33b9b005ab9f235b6c820cab2fdde5c9c18d8a97134"
     },
     {
       "id": "file:notebooks/001_inspeccion_cruda_base_y_morosidad.ipynb",
