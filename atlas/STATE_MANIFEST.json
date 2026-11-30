@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T03:44:13.016321+00:00",
+  "generated_at": "2026-11-30T02:56:10.037383+00:00",
   "project": {
     "name": "seps-segmento1-risk",
     "version": "0.17.0",
@@ -19,7 +19,7 @@
     "path": "/content/drive/MyDrive/seps-segmento1-risk/data/parquet/eeff"
   },
   "run_state": {
-    "started_at": "2026-11-20T03:32:46.411640+00:00",
+    "started_at": "2026-11-30T02:45:09.552782+00:00",
     "backend": "parquet+duckdb",
     "sources_checked": 10,
     "sources_discovered": 10,
@@ -31,11 +31,11 @@
     "errors": [
       {
         "source": "EEFF-MEN-BASE-2026",
-        "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /?sdm_process_download=1&download_id=3258 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b9c190>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+        "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /?sdm_process_download=1&download_id=3258 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c054a0c190>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
       },
       {
         "source": "EEFF-MEN-BASE-ANTERIORES",
-        "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /?sdm_process_download=1&download_id=899 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b9fb10>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+        "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /?sdm_process_download=1&download_id=899 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c054a0fb10>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
       }
     ],
     "warnings": [],
@@ -47,7 +47,7 @@
           "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/4/",
           "ok": false,
           "matches": 0,
-          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/4/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b9dbd0>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/4/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c054a0de50>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
         },
         {
           "source_key": "eeff_monthly",
@@ -55,15 +55,7 @@
           "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/2/",
           "ok": false,
           "matches": 0,
-          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/2/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b9da90>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
-        },
-        {
-          "source_key": "eeff_monthly",
-          "page": 6,
-          "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/6/",
-          "ok": false,
-          "matches": 0,
-          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/6/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b9dd10>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/2/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c054a0dbd0>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
         },
         {
           "source_key": "eeff_monthly",
@@ -71,15 +63,7 @@
           "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/",
           "ok": false,
           "matches": 0,
-          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b9c910>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
-        },
-        {
-          "source_key": "eeff_monthly",
-          "page": 5,
-          "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/5/",
-          "ok": false,
-          "matches": 0,
-          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/5/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b9de50>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c0549cb620>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
         },
         {
           "source_key": "eeff_monthly",
@@ -87,31 +71,23 @@
           "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/3/",
           "ok": false,
           "matches": 0,
-          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/3/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b5b770>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/3/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c054a0dd10>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
         },
         {
           "source_key": "eeff_monthly",
-          "page": 8,
-          "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/8/",
+          "page": 6,
+          "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/6/",
           "ok": false,
           "matches": 0,
-          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/8/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b9e5d0>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/6/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c054a0d810>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
         },
         {
           "source_key": "eeff_monthly",
-          "page": 10,
-          "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/10/",
+          "page": 5,
+          "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/5/",
           "ok": false,
           "matches": 0,
-          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/10/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b9e850>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
-        },
-        {
-          "source_key": "eeff_monthly",
-          "page": 11,
-          "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/11/",
-          "ok": false,
-          "matches": 0,
-          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/11/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b9ead0>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/5/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c054a0da90>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
         },
         {
           "source_key": "eeff_monthly",
@@ -119,7 +95,15 @@
           "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/7/",
           "ok": false,
           "matches": 0,
-          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/7/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b9e0d0>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/7/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c054a0e0d0>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+        },
+        {
+          "source_key": "eeff_monthly",
+          "page": 8,
+          "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/8/",
+          "ok": false,
+          "matches": 0,
+          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/8/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c054a0e350>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
         },
         {
           "source_key": "eeff_monthly",
@@ -127,7 +111,23 @@
           "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/9/",
           "ok": false,
           "matches": 0,
-          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/9/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b9e490>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/9/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c054a0e5d0>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+        },
+        {
+          "source_key": "eeff_monthly",
+          "page": 10,
+          "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/10/",
+          "ok": false,
+          "matches": 0,
+          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/10/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c054a0e850>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+        },
+        {
+          "source_key": "eeff_monthly",
+          "page": 11,
+          "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/11/",
+          "ok": false,
+          "matches": 0,
+          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/11/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c054a0ead0>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
         },
         {
           "source_key": "eeff_monthly",
@@ -135,23 +135,7 @@
           "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/12/",
           "ok": false,
           "matches": 0,
-          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/12/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b9ed50>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
-        },
-        {
-          "source_key": "eeff_monthly",
-          "page": 13,
-          "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/13/",
-          "ok": false,
-          "matches": 0,
-          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/13/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b9efd0>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
-        },
-        {
-          "source_key": "eeff_monthly",
-          "page": 14,
-          "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/14/",
-          "ok": false,
-          "matches": 0,
-          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/14/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b9f250>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/12/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c054a0ed50>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
         },
         {
           "source_key": "eeff_monthly",
@@ -159,7 +143,23 @@
           "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/15/",
           "ok": false,
           "matches": 0,
-          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/15/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ad575b9f4d0>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/15/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c054a0f4d0>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+        },
+        {
+          "source_key": "eeff_monthly",
+          "page": 14,
+          "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/14/",
+          "ok": false,
+          "matches": 0,
+          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/14/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c054a0f250>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
+        },
+        {
+          "source_key": "eeff_monthly",
+          "page": 13,
+          "url": "https://estadisticas.seps.gob.ec/index.php/sdm_categories/bases-financiero/page/13/",
+          "ok": false,
+          "matches": 0,
+          "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estadisticas.seps.gob.ec', port=443): Max retries exceeded with url: /index.php/sdm_categories/bases-financiero/page/13/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78c054a0efd0>, 'Connection to estadisticas.seps.gob.ec timed out. (connect timeout=90)'))\"))"
         }
       ],
       "modes": [
@@ -201,9 +201,9 @@
       "mode": "live",
       "entities": 52,
       "default_ruc": "1790866084001",
-      "generated_at": "2026-11-20T03:42:54.720126+00:00",
+      "generated_at": "2026-11-30T02:55:05.271673+00:00",
       "bundle_bytes": 5117121,
-      "build_id": "0261120T0342547201260000",
+      "build_id": "0261130T0255052716730000",
       "index": "/content/drive/MyDrive/seps-segmento1-risk/githubpage/index.html"
     },
     "storage": {
@@ -215,7 +215,7 @@
       "sources": 9,
       "path": "/content/drive/MyDrive/seps-segmento1-risk/data/parquet/eeff"
     },
-    "finished_at": "2026-11-20T03:43:54.621537+00:00"
+    "finished_at": "2026-11-30T02:55:46.888289+00:00"
   },
   "validation": {
     "unresolved": 0,
@@ -223,8 +223,8 @@
   },
   "handoff": {
     "latest": "atlas/handoff/LATEST_STATE.zip",
-    "snapshot": "atlas/handoff/snapshots/SEPS_STATE_20261120034415.zip",
+    "snapshot": "atlas/handoff/snapshots/SEPS_STATE_20261130025612.zip",
     "files": 123,
-    "sha256": "e7fea8546ee3faa6917dfbe4f7d3305f74e0b0da8c41d875fdd1b43ce5db6028"
+    "sha256": "bd0b25f112e1f359bdd9d2df0fdc6b1b1ce5f9590cdb7978df151e980b324543"
   }
 }
